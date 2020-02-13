@@ -26,3 +26,33 @@ Koneeseen asennettiin PostgreSQL versio 11 jakelun virallisesta repositoriosta.
 apt-get update
 apt-get install postgresql-11
 ```
+
+```
+apt-get install curl ca-certificates gnupg
+curl https://www.postgresql.org/media/keys/ACCC4CF8.asc | apt-key add -
+```
+pgAdmin 4:n asennus Debian 10 versioon
+
+
+```
+nano /etc/apt/sources.list.d/pgdg.list
+deb http://apt.postgresql.org/pub/repos/apt/ buster-pgdg main
+```
+tehdään repositorio kansio
+
+
+```
+apt-get update
+apt-get install pgadmin4  pgadmin4-apache2
+```
+ladataan ja päivitetään pgAdmin4 ja apache2
+nyt pääset pgAdmin4 sivuille joko http://SERVER_IP/pgadmin4 tai http://localhost/pgadmin4
+vielä tarvitsee configuroida salasana
+
+
+```
+sudo su - postgres
+psql -c "alter user postgres with password 'Q2werty'" 
+ALTER ROLE
+```
+nyt salasana on tehty ja pystyt tekemään pgAdmin4 serverin
