@@ -46,7 +46,8 @@ apt-get update
 apt-get install pgadmin4  pgadmin4-apache2
 ```
 ladataan ja päivitetään pgAdmin4 ja apache2
-nyt pääset pgAdmin4 sivuille joko http://SERVER_IP/pgadmin4 tai http://localhost/pgadmin4
+nyt pääset pgAdmin4 sivuille joko 
+http://SERVER_IP/pgadmin4 tai http://localhost/pgadmin4
 vielä tarvitsee configuroida salasana
 
 
